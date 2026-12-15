@@ -1,1 +1,68 @@
 
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Final Website HTML and CSS</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Google Fonts Links For Icon -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Aleo:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <a class="logo" href="#">Online <span>Filipino</span> Workers</a>
+        <ul class="menu-links">
+          <span id="close-menu-btn" class="material-symbols-outlined">close</span>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Services</a></li>
+          <li><a href="#">Process</a></li>
+          <li><a href="#">Pricing</a></li>
+        </ul>
+
+        <button type="button" class="nav-cta" >Book a Call</button>
+        <span id="hamburger-btn" class="material-symbols-outlined">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+      </span>
+      </nav>
+    </header>
+
+    <section class="hero-section">
+      <div class="content">
+        <h1>Buy Back Your Time with <span>Filipino</span> Virtual Assistants</h1>
+        <p>
+          Stop drowning in daily admin. From inbox management to specialized project support, get the dedicated backup you need to reclaim hours in your week.
+        </p>
+
+        <button type="button" class="nav-cta" >Work With Us</button>
+        <div class="note"><span>&#9734;&#9734;&#9734;&#9734;&#9734;</span>Your dedicated partner, not just an outsourced task-taker.</div>
+      </div>
+    </section>
+
+    <footer>
+        <p>All rights reserved ©2026 <a href="https://github.com/PrinceMacuja" target="_blank">Prince Macuja</a></p>
+      </footer>
+
+    <script>
+      const header = document.querySelector("header");
+      const hamburgerBtn = document.querySelector("#hamburger-btn");
+      const closeMenuBtn = document.querySelector("#close-menu-btn");
+
+      // Toggle mobile menu on hamburger button click
+      hamburgerBtn.addEventListener("click", () => header.classList.toggle("show-mobile-menu"));
+
+      // Close mobile menu on close button click
+      closeMenuBtn.addEventListener("click", () => hamburgerBtn.click());
+    </script>
+    
+  </body>
+</html>
