@@ -96,7 +96,7 @@ header .navbar {
 
 .hero-section {
   height: 85vh;
-  background-image: url("../image/ofw-hero.jpg");
+  background-image: url("../images/ofw-hero.jpg");
   background-position: center;
   background-size: cover;
   margin-top: 80px;
