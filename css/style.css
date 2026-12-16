@@ -99,7 +99,7 @@ header {
 
 .hero-section {
   min-height: 85vh;
-  background-image: url("../image/ofw-hero-background.jpg");
+  background-image: url("../images/ofw-hero-background.jpg");
   background-size: cover;
   display: flex;
   align-items: center;
