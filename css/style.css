@@ -37,7 +37,7 @@ header .navbar {
 }
 
 .navbar .logo:hover {
-  color: #EEEEEE;
+  color: #FF933E;
   text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.5);
   text-decoration: none;
 }
@@ -64,16 +64,12 @@ header .navbar {
   text-decoration: underline;
 }
 
-.navbar a:active {
+.navbar ul a:active {
   color: #071B2B;
   text-decoration: underline;
   background-color: #EEEEEE;
   padding: 8px 15px;
   border-radius: 8px;
-}
-
-.navbar a.logo:active {
-  background: none !important;
 }
 
 .nav-cta {
