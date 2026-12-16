@@ -99,7 +99,7 @@ header {
 
 .hero-section {
   min-height: 85vh;
-  background-image: url("../images/ofw-hero-background.jpg");
+  background-image: url("../image/ofw-hero-background.jpg");
   background-size: cover;
   display: flex;
   align-items: center;
@@ -125,6 +125,7 @@ header {
 
 .hero-section .content h1 span {
   color: #B9E4E8;
+  /*text-shadow: 1px 1px 4px rgba(255, 255, 255, 0.5);*/
 }
 
 .hero-section .content p {
@@ -208,7 +209,7 @@ footer a:hover {
   }
 
   .navbar .logo {
-    font-size: 1.7rem;
+    font-size: 2.5rem;
   }
 
   .navbar button {
@@ -220,8 +221,8 @@ footer a:hover {
   }
 
   #hamburger-btn svg {
-    height: 28px;
-    width: 28px;
+    height: 40px;
+    width: 40px;
   }
 
   .navbar .menu-links {
@@ -261,7 +262,7 @@ footer a:hover {
   }
 
   .hero-section .content h1 {
-    font-size: 2.3rem;
+    font-size: 2.5rem;
     line-height: 60px;
   }
   
@@ -280,6 +281,11 @@ footer a:hover {
     font-size: 1.5rem;
   }
 
+  #hamburger-btn svg {
+    height: 32px;
+    width: 32px;
+  }
+
   .hero-section .content h1 {
    font-size: 2rem;
    line-height: 40px;
@@ -287,5 +293,38 @@ footer a:hover {
 
   .hero-section .content p {
    font-size: 1rem;
+  }
+}
+
+@media (max-width: 375px) {
+
+  .navbar .logo {
+    font-size: 1.3rem;
+  }
+
+  #hamburger-btn svg {
+    height: 28px;
+    width: 28px;
+  }
+}
+
+@media (max-width: 320px) {
+
+  .navbar .logo {
+    font-size: 1.1rem;
+  }
+
+  #hamburger-btn svg {
+    height: 22px;
+    width: 22px;
+  }
+
+  .hero-section .content h1 {
+   font-size: 1.5rem;
+   line-height: 40px;
+  }
+
+  .hero-section .content p {
+   font-size: .8rem;
   }
 }
