@@ -82,12 +82,14 @@ header {
   color: #041D20;
   padding: 12px 30px;
   border: none;
-  border-radius: 6px;
+  border-radius: 50px;
   cursor: pointer;
   font-size: 1.2rem;
   font-weight: 500;
   font-family: inherit;
   transition: 0.2s ease;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .cta:hover {
