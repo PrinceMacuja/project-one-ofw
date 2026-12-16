@@ -125,7 +125,6 @@ header {
 
 .hero-section .content h1 span {
   color: #B9E4E8;
-  /*text-shadow: 1px 1px 4px rgba(255, 255, 255, 0.5);*/
 }
 
 .hero-section .content p {
@@ -254,7 +253,6 @@ footer a:hover {
 
   .hero-section .content {
     text-align: center;
-    /*margin: 0 auto;*/
     padding-top: 40px;
   }
 
@@ -274,5 +272,20 @@ footer a:hover {
   .hero-image img {
     width: 100%;
     height: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar .logo {
+    font-size: 1.5rem;
+  }
+
+  .hero-section .content h1 {
+   font-size: 2rem;
+   line-height: 40px;
+  }
+
+  .hero-section .content p {
+   font-size: 1rem;
   }
 }
