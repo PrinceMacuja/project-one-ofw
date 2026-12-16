@@ -16,6 +16,8 @@ header {
   width: 100%;
   padding: 15px 20px;
   background-color: rgba(185, 228, 232, 0.75);
+  border-radius: 50px;
+  border: 2px solid #B9E4E8;
 }
 
 header .navbar {
@@ -96,7 +98,7 @@ header .navbar {
   background-image: url("../images/ofw-hero.jpg");
   background-position: center;
   background-size: cover;
-  margin: 80px 20px 0;
+  margin: 85px 20px 0;
   display: flex;
   align-items: center;
   justify-content: center;
